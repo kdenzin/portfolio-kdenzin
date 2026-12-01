@@ -18,3 +18,10 @@ Contents:
 
 - An analysis of our use of the Intercultural Development Inventory. I presented these results at a faculty meeting. (R)
 - A report generated from a survey developed to measure pre-intern (before student teaching, basically) confidence regarding our benchmark measurements (R).
+
+Part Three:
+Data Science Graduate coursework from Fall 2026.
+
+Contents:
+
+- A Jupyter Notebook used to analyze the MSU Teacher Preparation Program's 2025-26 student teaching placements created both for CMSE 830 and for my colleague's reference. (https://cmse830-midterm-denzin.streamlit.app/)
