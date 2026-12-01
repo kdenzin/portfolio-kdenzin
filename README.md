@@ -24,4 +24,4 @@ Data Science Graduate coursework from Fall 2026.
 
 Contents:
 
-- A Jupyter Notebook used to analyze the MSU Teacher Preparation Program's 2025-26 student teaching placements created both for CMSE 830 and for my colleague's reference. (https://cmse830-midterm-denzin.streamlit.app/)
+- A Jupyter Notebook used to analyze the MSU Teacher Preparation Program's 2025-26 student teaching placements created both for CMSE 830 and for my colleague's reference. (https://cmse830-midterm-denzin.streamlit.app/) (Python)
